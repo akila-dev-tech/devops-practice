@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    runs_on: ubuntu_latest
+    runs_on: ubuntu-latest
 
   steps:
     -name: Clone the code
