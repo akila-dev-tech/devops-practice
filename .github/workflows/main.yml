@@ -1,19 +1,24 @@
-name: week 04 CI CD pipeline
-on:
-pull_request:
-branches: [main]
-push:
-branches: [main]
+
+name: Week 04 CI CD Pipeline
+
+"on":
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
 jobs:
-test:
-name: Basic pipeline test
-runs-on: ubuntu-latest
-steps:
--name: checkout Code
-uses: actions/checkout@v4
+  test:
+    name: Basic Pipeline Test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
 
--name: check Node.js Version
-run: node --version
+      - name: Check Node.js Version
+        run: node --version
 
--name: Check project files
-run: ls -la
+      - name: Check Project Files
+        run: ls -la
