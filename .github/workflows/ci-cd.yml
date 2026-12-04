@@ -10,13 +10,12 @@ on:
 jobs:
   sonar-check:
     runs-on: self-hosted
-steps:
+    steps:
     - name: Checkout code
     uses: actions/checkout@v4
 
     - name: SonarQube Scan
     uses: SonarSource/sonarqube-scan-action@v4
     env:
-      SONAR_TOKEN: $
-  {{secrets.SONAR_TOKEN}}
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
     SONAR_HOST_URL: http://localhost:9000
